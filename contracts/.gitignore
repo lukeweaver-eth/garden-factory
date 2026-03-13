@@ -1,0 +1,38 @@
+# Hardhat
+cache/
+artifacts/
+typechain-types/
+
+# Hardhat Deploy
+deployments/*/solcInputs/
+
+# Keep deployment artifacts but ignore temp files
+!deployments/
+deployments/*
+!deployments/mainnet/
+!deployments/sepolia/
+deployments/mainnet/*
+deployments/sepolia/*
+!deployments/**/*.json
+!deployments/**/.chainId
+
+# Environment
+.env
+.env.enc
+*.key
+
+# TypeScript
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
+
+# Coverage
+coverage/
+coverage.json
+
+# Gas reports
+gasReporterOutput.json
+
+# Logs
+*.log
