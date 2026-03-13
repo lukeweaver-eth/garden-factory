@@ -490,10 +490,14 @@ async function loadGardens(){
 
     for(let i=0;i<gardens.length;i++){
       const g=gardens[i];
-      const{gtitle,term,gardenUrls,exhibitionText}=gardenDetails[i];
+      let{gtitle,term,gardenUrls,exhibitionText}=gardenDetails[i];
       const name=g.curatorName||'anonymous';
       const short=g.garden.substring(0,8)+'...'+g.garden.substring(38);
       const sym=g.unicodeSymbol||'\u2698';
+
+      // Add hardcoded URLs for specific gardens
+      if(i===1){gardenUrls=['worldcomputersculpture.garden'];}
+      if(i===2){gardenUrls=['superrare.com/curation/editorial/intimate-systems'];}
 
       const entryId='garden-entry-'+g.garden.toLowerCase().replace(/[^a-z0-9]/g,'');
 
